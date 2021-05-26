@@ -1,0 +1,1 @@
+![](https://utmedu-my.sharepoint.com/:i:/g/personal/al02713229_tecmilenio_mx/EYX5aRr-gbVAttsjAnBJkwABaHxnD-yEyRrI7y85dVLHPQ?e=QQHf1O)
